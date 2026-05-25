@@ -1,0 +1,10 @@
+[package]
+name = "gaming-mode"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dirs = "6.0.0"
+mordomo-core = { version = "0.1.0-1", path = "../../../../../dev/whiskers/mordomo-core" }
+regex = "1.12.3"
+tokio = { version = "1.52.3", features = ["full"] }
